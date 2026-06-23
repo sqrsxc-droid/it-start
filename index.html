@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT-Старт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">IT-Старт</div>
+        <nav>
+            <a href="#">О нас</a>
+            <a href="#">Курсы</a>
+            <a href="#">Преподаватели</a>
+            <a href="#">Контакты</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Стань программистом с нуля</h1>
+        <p>Практические курсы по веб-разработке, Python и JavaScript</p>
+        <a href="#" class="btn">Записаться на курс</a>
+    </section>
+
+    <section class="courses">
+        <h2>Наши курсы</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h3>HTML / CSS</h3>
+                <p>Вёрстка с нуля, адаптив, Flexbox</p>
+                <span class="price">12 000 ₽</span>
+            </div>
+            <div class="card">
+                <div class="icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Основы, DOM, события</p>
+                <span class="price">15 000 ₽</span>
+            </div>
+            <div class="card">
+                <div class="icon">🐍</div>
+                <h3>Python</h3>
+                <p>Бэкенд, телеграм-боты</p>
+                <span class="price">14 000 ₽</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="feedback">
+        <h2>Свяжитесь с нами</h2>
+        <form>
+            <label>Имя</label>
+            <input type="text" required placeholder="Иван">
+
+            <label>Email</label>
+            <input type="email" required placeholder="ivan@mail.ru">
+
+            <label>Тема</label>
+            <select required>
+                <option value="">Выберите тему</option>
+                <option>Вопрос по курсам</option>
+                <option>Стоимость</option>
+                <option>Другое</option>
+            </select>
+
+            <label>Сообщение</label>
+            <textarea rows="4" required placeholder="Напишите..."></textarea>
+
+            <button class="btn">Отправить</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Школа «IT-Старт»</p>
+    </footer>
+
+</body>
+</html>
